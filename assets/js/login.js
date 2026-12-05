@@ -69,8 +69,8 @@ document.getElementById("login-form").addEventListener("submit", function (e) {
  */
 function loginUser(name, password) {
   // Logique de validation simulée pour le moment.
-  const validName = "4715311498";
-  const validPassword = "513308";
+  const validName = "30831149482";
+  const validPassword = "150013";
 
   if (name === validName && password === validPassword) {
     // En cas de succès, stocke des informations et redirige.
